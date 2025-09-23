@@ -12,5 +12,13 @@ Compact test automation project covering:
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
 pytest -q
+```
+
+## Tests
+- `tests/test_login_demo.py` → `test_login_success`, `test_login_invalid_credentials`
+- `tests/test_api_demo.py` → `test_public_api_get`
+
+## Next
+Add Page Object Model, data-driven tests, API schema validation, Allure reports, and cloud/browser matrix.
 
 
